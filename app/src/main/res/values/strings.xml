@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">微信日程助手</string>
+    <string name="settings">设置</string>
+    
+    <!-- 主界面 -->
+    <string name="tab_schedule">日程</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_settings">设置</string>
+    <string name="no_schedules">暂无日程</string>
+    <string name="no_history">暂无历史记录</string>
+    
+    <!-- 无障碍服务 -->
+    <string name="accessibility_service_description">微信日程助手需要无障碍服务权限来监听微信消息，识别其中的日程安排并自动添加到待办事项。\n\n我们承诺：\n• 仅读取微信消息文本内容\n• 不会保存完整的聊天记录\n• 仅将必要信息发送到AI服务器进行识别\n• 所有数据仅在本地处理和存储</string>
+    <string name="accessibility_service_enabled">无障碍服务已开启</string>
+    <string name="accessibility_service_disabled">无障碍服务未开启</string>
+    <string name="enable_accessibility_service">开启无障碍服务</string>
+    <string name="accessibility_permission_required">需要无障碍服务权限才能监听微信消息</string>
+    
+    <!-- 通知监听服务 -->
+    <string name="notification_listener_service_enabled">通知监听服务已开启</string>
+    <string name="notification_listener_service_disabled">通知监听服务未开启（推荐）</string>
+    <string name="enable_notification_listener_service">开启通知监听服务</string>
+    <string name="notification_listener_permission_required">需要通知监听权限才能读取微信通知</string>
+    
+    <!-- 权限 -->
+    <string name="permission_calendar">需要日历权限来添加日程</string>
+    <string name="permission_alarm">需要闹钟权限来设置提醒</string>
+    <string name="permission_notification">需要通知权限来提醒您</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="permission_denied">权限被拒绝，部分功能可能无法使用</string>
+    
+    <!-- 日程 -->
+    <string name="schedule_title">标题</string>
+    <string name="schedule_time">时间</string>
+    <string name="schedule_location">地点</string>
+    <string name="schedule_description">描述</string>
+    <string name="schedule_added">已添加到日历</string>
+    <string name="schedule_add_failed">添加日程失败</string>
+    <string name="schedule_delete">删除</string>
+    <string name="schedule_edit">编辑</string>
+    <string name="schedule_detail">日程详情</string>
+    
+    <!-- AI解析 -->
+    <string name="ai_parsing">AI识别中…</string>
+    <string name="ai_parse_success">识别成功</string>
+    <string name="ai_parse_failed">识别失败</string>
+    <string name="ai_config_missing">请先配置AI API</string>
+    
+    <!-- 设置 -->
+    <string name="settings_ai">AI配置</string>
+    <string name="settings_ai_api_key">API密钥</string>
+    <string name="settings_ai_api_url">API地址</string>
+    <string name="settings_ai_model">模型名称</string>
+    <string name="settings_notification">通知设置</string>
+    <string name="settings_notification_enabled">开启通知</string>
+    <string name="settings_auto_add">自动添加日程</string>
+    <string name="settings_auto_add_desc">识别到日程后自动添加到日历</string>
+    <string name="settings_confirm_before_add">添加前确认</string>
+    <string name="settings_confirm_before_add_desc">识别到日程后需要确认才添加</string>
+    <string name="settings_reminder">默认提醒时间</string>
+    <string name="settings_reminder_15min">提前15分钟</string>
+    <string name="settings_reminder_30min">提前30分钟</string>
+    <string name="settings_reminder_1hour">提前1小时</string>
+    <string name="settings_reminder_1day">提前1天</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_privacy">隐私政策</string>
+    
+    <!-- 通知 -->
+    <string name="notification_channel_name">日程提醒</string>
+    <string name="notification_channel_description">新日程识别和提醒通知</string>
+    <string name="notification_new_schedule">发现新日程</string>
+    <string name="notification_reminder">日程提醒</string>
+    
+    <!-- 按钮 -->
+    <string name="confirm">确认</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="add">添加</string>
+    <string name="ok">好的</string>
+    
+    <!-- 消息 -->
+    <string name="loading">加载中…</string>
+    <string name="no_data">暂无数据</string>
+    <string name="network_error">网络错误</string>
+    <string name="save_success">保存成功</string>
+    <string name="delete_success">删除成功</string>
+    <string name="operation_failed">操作失败</string>
+</resources>
+

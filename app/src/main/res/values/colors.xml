@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 - 科技蓝 -->
+    <color name="primary">#1890FF</color>
+    <color name="primary_dark">#0066FF</color>
+    <color name="primary_light">#40A9FF</color>
+    <color name="primary_variant">#096DD9</color>
+    
+    <!-- 辅助色 -->
+    <color name="secondary">#52C41A</color>
+    <color name="secondary_dark">#389E0D</color>
+    <color name="secondary_light">#73D13D</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#FFFFFF</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_card">#FAFAFA</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#262626</color>
+    <color name="text_secondary">#8C8C8C</color>
+    <color name="text_tertiary">#BFBFBF</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- 分隔线 -->
+    <color name="divider">#E8E8E8</color>
+    <color name="border">#D9D9D9</color>
+    
+    <!-- 状态色 -->
+    <color name="success">#52C41A</color>
+    <color name="warning">#FAAD14</color>
+    <color name="error">#F5222D</color>
+    <color name="info">#1890FF</color>
+    
+    <!-- 透明度 -->
+    <color name="transparent">#00000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="shadow">#1A000000</color>
+    
+    <!-- 图标 -->
+    <color name="icon_normal">#595959</color>
+    <color name="icon_disabled">#BFBFBF</color>
+</resources>
+
